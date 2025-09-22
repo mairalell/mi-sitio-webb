@@ -1,0 +1,310 @@
+body{ background-color: rgb(219, 237, 255);
+text-align:center;
+margin: 20px;
+padding: 20px;
+border: 2px solid rgb(88, 162, 138);
+}
+header {
+  background-color: #a9dccd;
+  color: rgb(0, 0, 0);
+  padding: 1em;
+}
+section{ margin: 30x;
+padding: 20px;}
+img{ text-align: center;}
+
+
+.section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px;
+  gap: 20px;
+}
+.section:nth-child(even) {
+  flex-direction: row-reverse;
+}
+.costado{ text-align: left;}
+
+.contenedor{
+  text-align:left;
+  margin: 50px;
+  width: 80%;
+}
+title{text-align: center;}
+h2{margin-bottom: 5px;}
+.box{margin-bottom: 10px;
+position: relative;
+margin: 20px;
+text-align: left;
+ 
+}
+.box::before{ content: '';
+position: absolute;
+width: 3px;
+height:120% ;
+background: rgb(11, 16, 32);
+left: -15px;
+top: 10px;
+text-align: left;
+}
+.box::after{ content: '';
+position: absolute;
+width: 20px;
+height:20px ;
+border-radius: 50%;
+background: rgb(11, 29, 46);
+left: -23px;
+top: 5px;
+text-align: left;
+}
+
+
+.header3{ background-image: url(tutoriels-videos-ia-firefly-photoshop-DD.jpg);
+background-size: cover;
+background-position: center;
+padding: 100px;
+}
+.header2{ background-image: url(Falso-sitio-de-CapCut-que-ofrece-crear-videos-con-IA-descarga-software-malicioso-de-acceso-remoto-ESET.jpg);
+background-size: cover;
+background-position: center;
+padding: 100px;
+}
+.header4{ background-image: url(trint\ footo.jpg);
+background-size: cover;
+background-position: center;
+padding: 100px;
+}
+
+header::before{content: "";
+position: absolute;
+
+background: rgba(0,0,0,0,4);}
+
+img{  text-align: center;
+  width:900px;
+height: auto;
+display: block;
+margin: 0 auto;}
+
+nav {
+  background-color: #333;   /* fondo oscuro */
+  padding: 10px;
+}
+
+nav ul {
+  list-style: none;        
+  margin: 0;
+  padding: 0;
+  display: flex;             
+  justify-content: center;   
+}
+
+nav ul li {
+  margin: 0 15px;            
+}
+
+nav ul li a {
+  text-decoration: none;    
+  color: white;              
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  color: rgb(128, 39, 39);}
+
+  header {
+  position: relative;
+}
+
+nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.5); 
+  padding: 10px;
+}
+footer {
+  background-color: #b2f8f8;
+  text-align: center;
+  padding: 1em;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;  /* menú a la izquierda, buscador a la derecha */
+  align-items: center;
+  background-color: #111;
+  padding: 10px 20px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li {
+  margin: 0 15px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: #ff69b4;
+}
+
+/* Buscador */
+.search-box input {
+  padding: 5px;
+}
+
+.search-box button {
+  padding: 5px 10px;
+  background: #ff69b4;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* HEADER CON IMAGEN */
+.header1 {
+  background-image: url("FONOAZUL.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 300px;  /* controla la altura de la foto */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-shadow: 1px 1px 3px black;
+   font-family: "brush script mt",cursive;}
+
+
+
+
+
+
+.header2{
+  background-image: url("FONOAZUL.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 300px;  /* controla la altura de la foto */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-shadow: 1px 1px 3px black;
+  font-family: "brush script mt",cursive;}
+.header3 {
+  background-image: url("FONOAZUL.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 300px;  /* controla la altura de la foto */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-shadow: 1px 1px 3px black;
+   font-family: "brush script mt",cursive;}
+
+
+.header4{
+  background-image: url("FONOAZUL.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 300px;  /* controla la altura de la foto */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-shadow: 1px 1px 3px black;
+   font-family: "brush script mt",cursive;}
+
+  img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+
+.capcut {
+  background-color: #ad99c4; 
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.photoshop {
+  background-color:#ad99c4; 
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.trint{
+  background-color: #ad99c4; 
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+ 
+.color{ background-color: #ad99c4; }
+.leyes{background-color: #ad99c4; }
+.linea{background-color: #ad99c4; }
+.tabla-ia {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabla-ia th, 
+.tabla-ia td {
+  border: 1px solid #000000;
+  padding: 8px;
+  text-align: left;
+}
+
+
+@media screen and (max-width: 600px) {
+  .tabla-ia thead {
+    display: none;
+  }
+
+  .tabla-ia, 
+  .tabla-ia tbody, 
+  .tabla-ia tr, 
+  .tabla-ia td {
+    display: block;
+    width: 100%;
+  }
+
+  .tabla-ia tr {
+    margin-bottom: 15px;
+    border: 1px solid #000000;
+    border-radius: 8px;
+    padding: 10px;
+    background: #252020;
+  }
+
+  .tabla-ia td {
+    border: none;
+    padding: 6px 0;
+    position: relative;
+    text-align: right; 
+  }
+
+  .tabla-ia td::before {
+    content: attr(data-label); 
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+    text-align: left;
+  }
+}
